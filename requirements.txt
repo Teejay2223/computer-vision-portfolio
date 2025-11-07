@@ -1,0 +1,29 @@
+# Computer Vision & Robotics Portfolio - Dependencies
+# Python 3.8+ required
+
+# Core CV Libraries
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0  # Optional: extra modules (SIFT, SURF, etc.)
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Deep Learning & Object Detection
+ultralytics>=8.0.0  # YOLOv8
+torch>=2.0.0       # PyTorch (YOLO backend)
+torchvision>=0.15.0
+
+# Hand Tracking & Pose Estimation
+mediapipe>=0.10.0
+
+# Data Processing & Visualization
+Pillow>=10.0.0
+scipy>=1.10.0
+
+# Utilities
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# Optional: For advanced features
+# imutils>=0.5.4  # Convenience functions
+# scikit-image>=0.21.0  # Additional image processing
+# pandas>=2.0.0  # Data analysis for metrics

@@ -1,0 +1,5 @@
+train: C:/Users/HP PRO/Desktop/cv_learning/day_1/block_dataset/images
+val: C:/Users/HP PRO/Desktop/cv_learning/day_1/block_dataset/images
+
+names:
+  0: block

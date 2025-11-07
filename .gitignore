@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model files (optional - keep trained weights but exclude intermediate)
+runs/detect/train*/weights/last.pt  # Keep best.pt only
+*.onnx
+*.tflite
+
+# Dataset (if large - use Git LFS or exclude)
+# Uncomment if dataset is > 100MB
+# block_dataset/images/*.jpg
+# block_dataset/images/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.cache
+
+# Output files (optional - uncomment if outputs are generated frequently)
+# outputs/
+# demos/
